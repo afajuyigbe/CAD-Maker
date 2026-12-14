@@ -1,0 +1,104 @@
+# Project7214; flat colours; no external textures.
+newmtl material_01
+Ka 0.2 0.2 0.2
+Kd 0.866667 0.847059 0.807843
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_02
+Ka 0.2 0.2 0.2
+Kd 0.411765 0.466667 0.482353
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_03
+Ka 0.2 0.2 0.2
+Kd 0.717647 0.658824 0.592157
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_04
+Ka 0.2 0.2 0.2
+Kd 0.482353 0.521569 0.529412
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_05
+Ka 0.2 0.2 0.2
+Kd 0.674510 0.600000 0.521569
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_06
+Ka 0.2 0.2 0.2
+Kd 0.772549 0.721569 0.650980
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_07
+Ka 0.2 0.2 0.2
+Kd 0.521569 0.576471 0.556863
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_08
+Ka 0.2 0.2 0.2
+Kd 0.780392 0.796078 0.792157
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_09
+Ka 0.2 0.2 0.2
+Kd 0.678431 0.596078 0.517647
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_10
+Ka 0.2 0.2 0.2
+Kd 0.486275 0.521569 0.537255
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_11
+Ka 0.2 0.2 0.2
+Kd 0.725490 0.666667 0.600000
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_12
+Ka 0.2 0.2 0.2
+Kd 0.211765 0.364706 0.466667
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl material_13
+Ka 0.2 0.2 0.2
+Kd 0.400000 0.545098 0.658824
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
