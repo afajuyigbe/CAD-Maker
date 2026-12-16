@@ -1,0 +1,78 @@
+# Approved7215model; photograph-guided finishes.
+
+newmtl brick
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 1.0000
+Pr 0.9
+Pm 0
+d 1
+illum 2
+map_Kd textures/brick-wall.png
+
+newmtl pale_roof
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 1.5556
+Pr 0.75
+Pm 0.12
+d 1
+illum 2
+map_Kd textures/pale-roof.png
+
+newmtl plant_roof
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 1.0000
+Pr 0.9
+Pm 0
+d 1
+illum 2
+map_Kd textures/russet-roof.png
+
+newmtl steel
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 4.6116
+Pr 0.55
+Pm 0.65
+d 1
+illum 2
+map_Kd textures/weathered-steel.png
+
+newmtl concrete
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 1.0000
+Pr 0.95
+Pm 0
+d 1
+illum 2
+map_Kd textures/concrete.png
+
+newmtl lagging
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 1.0000
+Pr 0.95
+Pm 0
+d 1
+illum 2
+map_Kd textures/fire-lagging.png
+
+newmtl tile
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.08 0.08 0.08
+Ns 1.0000
+Pr 0.9
+Pm 0
+d 1
+illum 2
+map_Kd textures/roof-tile.png
